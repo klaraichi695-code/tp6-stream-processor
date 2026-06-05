@@ -1,0 +1,140 @@
+2026-04-14 17:35:52,836 [INFO] main: ============================================================
+2026-04-14 17:35:52,848 [INFO] main: STARTING STREAM PROCESSOR IOT
+2026-04-14 17:35:52,857 [INFO] main: ============================================================
+2026-04-14 17:35:52,860 [INFO] main: Directory checked/created: outputs
+2026-04-14 17:35:52,863 [INFO] main: Directory checked/created: logs
+2026-04-14 17:35:52,878 [INFO] main: Directory checked/created: checkpoints
+2026-04-14 17:35:52,901 [INFO] main: Directory checked/created: data
+2026-04-14 17:35:52,917 [INFO] main: Successfully loaded 13 events from data/events.json
+2026-04-14 17:35:52,929 [INFO] main: Initializing queue and processor...
+2026-04-14 17:35:52,947 [INFO] src.processor: StreamProcessor initialized: window_size=60, allowed_lateness=120
+2026-04-14 17:35:52,965 [INFO] main: Checking for existing checkpoint...
+2026-04-14 17:35:52,967 [INFO] src.checkpoint: Checkpoint loaded <- checkpoints/state.json (0 keys)
+2026-04-14 17:35:52,969 [INFO] main: Starting event source...
+2026-04-14 17:35:52,969 [INFO] src.source: EventSource initialized with 13 events, delay=0.3s
+2026-04-14 17:35:52,977 [INFO] src.source: EventSource run method started
+2026-04-14 17:35:52,978 [INFO] src.source: EventSource thread started
+2026-04-14 17:35:52,981 [INFO] main: Event source thread started
+2026-04-14 17:35:52,980 [INFO] src.source: Source: emitted evt-001 (1/13)
+2026-04-14 17:35:52,981 [INFO] main: Starting main processing loop...
+2026-04-14 17:35:52,982 [INFO] src.processor: LATE-ACCEPTED evt-001 (lateness=110s)
+2026-04-14 17:35:52,983 [INFO] src.processor: FLUSH window (sensor_A, 1748768400): count=1, avg_temp=22.50
+2026-04-14 17:35:53,285 [INFO] src.source: Source: emitted evt-002 (2/13)
+2026-04-14 17:35:53,285 [INFO] src.processor: LATE-ACCEPTED evt-002 (lateness=110s)
+2026-04-14 17:35:53,293 [INFO] src.processor: FLUSH window (sensor_B, 1748768400): count=1, avg_temp=19.30
+2026-04-14 17:35:53,599 [INFO] src.source: Source: emitted evt-003 (3/13)
+2026-04-14 17:35:53,599 [INFO] src.processor: LATE-ACCEPTED evt-003 (lateness=110s)
+2026-04-14 17:35:53,629 [INFO] src.processor: FLUSH window (sensor_A, 1748768400): count=1, avg_temp=23.10
+2026-04-14 17:35:53,919 [INFO] src.source: Source: emitted evt-004 (4/13)
+2026-04-14 17:35:53,919 [INFO] src.processor: LATE-ACCEPTED evt-004 (lateness=110s)
+2026-04-14 17:35:53,935 [INFO] src.processor: FLUSH window (sensor_C, 1748768400): count=1, avg_temp=25.00
+2026-04-14 17:35:54,245 [INFO] src.source: Source: emitted evt-005 (5/13)
+2026-04-14 17:35:54,245 [INFO] src.processor: LATE-ACCEPTED evt-005 (lateness=50s)
+2026-04-14 17:35:54,259 [INFO] src.processor: FLUSH window (sensor_A, 1748768460): count=1, avg_temp=22.80
+2026-04-14 17:35:54,261 [INFO] src.metrics: [METRICS] elapsed=1.3s | processed=18 | throughput=13.9 evt/s | avg_latency=27416119.62s | backlog=0 | late=5 | dropped=0 | state_keys=0
+2026-04-14 17:35:54,561 [INFO] src.source: Source: emitted evt-006 (6/13)
+2026-04-14 17:35:54,562 [INFO] src.processor: LATE-ACCEPTED evt-006 (lateness=50s)
+2026-04-14 17:35:54,564 [INFO] src.processor: FLUSH window (sensor_B, 1748768460): count=1, avg_temp=19.80
+2026-04-14 17:35:54,864 [INFO] src.source: Source: emitted evt-007 (7/13)
+2026-04-14 17:35:54,864 [INFO] src.processor: LATE-ACCEPTED evt-007 (lateness=110s)
+2026-04-14 17:35:54,865 [INFO] src.processor: FLUSH window (sensor_A, 1748768400): count=1, avg_temp=22.20
+2026-04-14 17:35:55,165 [INFO] src.source: Source: emitted evt-008 (8/13)
+2026-04-14 17:35:55,166 [INFO] src.processor: LATE-ACCEPTED evt-008 (lateness=50s)
+2026-04-14 17:35:55,168 [INFO] src.processor: FLUSH window (sensor_C, 1748768460): count=1, avg_temp=24.50
+2026-04-14 17:35:55,468 [INFO] src.source: Source: emitted evt-009 (9/13)
+2026-04-14 17:35:55,469 [INFO] src.processor: LATE-ACCEPTED evt-009 (lateness=110s)
+2026-04-14 17:35:55,471 [INFO] src.processor: FLUSH window (sensor_B, 1748768400): count=1, avg_temp=19.00
+2026-04-14 17:35:55,771 [INFO] src.source: Source: emitted evt-010 (10/13)
+2026-04-14 17:35:55,772 [INFO] src.metrics: [METRICS] elapsed=2.8s | processed=23 | throughput=8.2 evt/s | avg_latency=27416104.09s | backlog=0 | late=9 | dropped=0 | state_keys=1
+2026-04-14 17:35:56,074 [INFO] src.source: Source: emitted evt-011 (11/13)
+2026-04-14 17:35:56,075 [WARNING] src.processor: DROPPED evt-011 (lateness=410s)
+2026-04-14 17:35:56,377 [INFO] src.source: Source: emitted evt-012 (12/13)
+2026-04-14 17:35:56,679 [INFO] src.source: Source: emitted evt-013 (13/13)
+2026-04-14 17:35:56,981 [INFO] src.source: Source: stream ended (sentinel sent)
+2026-04-14 17:35:56,982 [INFO] main: Sentinel received, stream ended
+2026-04-14 17:35:56,985 [INFO] main: Performing final flush...
+2026-04-14 17:35:56,986 [INFO] main: Exporting results...
+2026-04-14 17:35:56,992 [INFO] src.sink: Aggregates exported -> outputs/aggregates.csv (11 rows)
+2026-04-14 17:35:57,023 [INFO] src.sink: JSON exported -> outputs/late_events.json
+2026-04-14 17:35:57,035 [INFO] src.sink: JSON exported -> outputs/dropped_events.json
+2026-04-14 17:35:57,048 [INFO] src.sink: JSON exported -> outputs/run_report.json
+2026-04-14 17:35:57,084 [INFO] src.checkpoint: Checkpoint saved -> checkpoints/state.json (0 keys)
+2026-04-14 17:35:57,085 [INFO] main: ============================================================
+2026-04-14 17:35:57,085 [INFO] main: PIPELINE COMPLETED SUCCESSFULLY
+2026-04-14 17:35:57,087 [INFO] main: Total events processed: 26
+2026-04-14 17:35:57,091 [INFO] main: Windows flushed: 11
+2026-04-14 17:35:57,094 [INFO] main: Late events: 9
+2026-04-14 17:35:57,095 [INFO] main: Dropped events: 1
+2026-04-14 17:35:57,096 [INFO] main: Duration: 4.00 seconds
+2026-04-14 17:35:57,096 [INFO] main: Throughput: 6.49 evt/s
+2026-04-14 17:35:57,096 [INFO] main: ============================================================
+2026-04-14 17:50:42,016 [INFO] main: ============================================================
+2026-04-14 17:50:42,089 [INFO] main: STARTING STREAM PROCESSOR IOT
+2026-04-14 17:50:42,138 [INFO] main: ============================================================
+2026-04-14 17:50:42,334 [INFO] main: Directory checked/created: outputs
+2026-04-14 17:50:42,344 [INFO] main: Directory checked/created: logs
+2026-04-14 17:50:42,356 [INFO] main: Directory checked/created: checkpoints
+2026-04-14 17:50:42,357 [INFO] main: Directory checked/created: data
+2026-04-14 17:50:42,360 [INFO] main: Successfully loaded 13 events from data/events.json
+2026-04-14 17:50:42,419 [INFO] main: Initializing queue and processor...
+2026-04-14 17:50:42,441 [INFO] src.processor: StreamProcessor initialized: window_size=60, allowed_lateness=120
+2026-04-14 17:50:42,441 [INFO] main: Checking for existing checkpoint...
+2026-04-14 17:50:42,470 [INFO] src.checkpoint: Checkpoint loaded <- checkpoints/state.json (0 keys)
+2026-04-14 17:50:42,489 [INFO] main: Starting event source...
+2026-04-14 17:50:42,508 [INFO] src.source: EventSource initialized with 13 events, delay=0.3s
+2026-04-14 17:50:42,584 [INFO] src.source: EventSource run method started
+2026-04-14 17:50:42,584 [INFO] src.source: EventSource thread started
+2026-04-14 17:50:42,633 [INFO] main: Event source thread started
+2026-04-14 17:50:42,613 [INFO] src.source: Source: emitted evt-001 (1/13)
+2026-04-14 17:50:42,634 [INFO] main: Starting main processing loop...
+2026-04-14 17:50:42,705 [INFO] src.processor: LATE-ACCEPTED evt-001 (lateness=110s)
+2026-04-14 17:50:42,747 [INFO] src.processor: FLUSH window (sensor_A, 1748768400): count=1, avg_temp=22.50
+2026-04-14 17:50:42,964 [INFO] src.source: Source: emitted evt-002 (2/13)
+2026-04-14 17:50:42,964 [INFO] src.processor: LATE-ACCEPTED evt-002 (lateness=110s)
+2026-04-14 17:50:43,085 [INFO] src.processor: FLUSH window (sensor_B, 1748768400): count=1, avg_temp=19.30
+2026-04-14 17:50:43,288 [INFO] src.source: Source: emitted evt-003 (3/13)
+2026-04-14 17:50:43,288 [INFO] src.processor: LATE-ACCEPTED evt-003 (lateness=110s)
+2026-04-14 17:50:43,476 [INFO] src.processor: FLUSH window (sensor_A, 1748768400): count=1, avg_temp=23.10
+2026-04-14 17:50:43,695 [INFO] src.source: Source: emitted evt-004 (4/13)
+2026-04-14 17:50:43,695 [INFO] src.processor: LATE-ACCEPTED evt-004 (lateness=110s)
+2026-04-14 17:50:43,698 [INFO] src.processor: FLUSH window (sensor_C, 1748768400): count=1, avg_temp=25.00
+2026-04-14 17:50:43,998 [INFO] src.source: Source: emitted evt-005 (5/13)
+2026-04-14 17:50:43,998 [INFO] src.processor: LATE-ACCEPTED evt-005 (lateness=50s)
+2026-04-14 17:50:44,000 [INFO] src.processor: FLUSH window (sensor_A, 1748768460): count=1, avg_temp=22.80
+2026-04-14 17:50:44,000 [INFO] src.metrics: [METRICS] elapsed=1.6s | processed=31 | throughput=19.9 evt/s | avg_latency=27417009.39s | backlog=0 | late=5 | dropped=0 | state_keys=0
+2026-04-14 17:50:44,304 [INFO] src.source: Source: emitted evt-006 (6/13)
+2026-04-14 17:50:44,305 [INFO] src.processor: LATE-ACCEPTED evt-006 (lateness=50s)
+2026-04-14 17:50:44,314 [INFO] src.processor: FLUSH window (sensor_B, 1748768460): count=1, avg_temp=19.80
+2026-04-14 17:50:44,612 [INFO] src.source: Source: emitted evt-007 (7/13)
+2026-04-14 17:50:44,612 [INFO] src.processor: LATE-ACCEPTED evt-007 (lateness=110s)
+2026-04-14 17:50:44,614 [INFO] src.processor: FLUSH window (sensor_A, 1748768400): count=1, avg_temp=22.20
+2026-04-14 17:50:44,914 [INFO] src.source: Source: emitted evt-008 (8/13)
+2026-04-14 17:50:44,914 [INFO] src.processor: LATE-ACCEPTED evt-008 (lateness=50s)
+2026-04-14 17:50:44,918 [INFO] src.processor: FLUSH window (sensor_C, 1748768460): count=1, avg_temp=24.50
+2026-04-14 17:50:45,217 [INFO] src.source: Source: emitted evt-009 (9/13)
+2026-04-14 17:50:45,217 [INFO] src.processor: LATE-ACCEPTED evt-009 (lateness=110s)
+2026-04-14 17:50:45,218 [INFO] src.processor: FLUSH window (sensor_B, 1748768400): count=1, avg_temp=19.00
+2026-04-14 17:50:45,519 [INFO] src.source: Source: emitted evt-010 (10/13)
+2026-04-14 17:50:45,520 [INFO] src.metrics: [METRICS] elapsed=3.1s | processed=36 | throughput=11.7 evt/s | avg_latency=27416993.85s | backlog=0 | late=9 | dropped=0 | state_keys=1
+2026-04-14 17:50:45,822 [INFO] src.source: Source: emitted evt-011 (11/13)
+2026-04-14 17:50:45,823 [WARNING] src.processor: DROPPED evt-011 (lateness=410s)
+2026-04-14 17:50:46,127 [INFO] src.source: Source: emitted evt-012 (12/13)
+2026-04-14 17:50:46,431 [INFO] src.source: Source: emitted evt-013 (13/13)
+2026-04-14 17:50:46,734 [INFO] src.source: Source: stream ended (sentinel sent)
+2026-04-14 17:50:46,734 [INFO] main: Sentinel received, stream ended
+2026-04-14 17:50:46,737 [INFO] main: Performing final flush...
+2026-04-14 17:50:46,738 [INFO] main: Exporting results...
+2026-04-14 17:50:46,797 [INFO] src.sink: Aggregates exported -> outputs/aggregates.csv (11 rows)
+2026-04-14 17:50:46,806 [INFO] src.sink: JSON exported -> outputs/late_events.json
+2026-04-14 17:50:46,814 [INFO] src.sink: JSON exported -> outputs/dropped_events.json
+2026-04-14 17:50:46,821 [INFO] src.sink: JSON exported -> outputs/run_report.json
+2026-04-14 17:50:46,832 [INFO] src.checkpoint: Checkpoint saved -> checkpoints/state.json (0 keys)
+2026-04-14 17:50:46,837 [INFO] main: ============================================================
+2026-04-14 17:50:46,837 [INFO] main: PIPELINE COMPLETED SUCCESSFULLY
+2026-04-14 17:50:46,838 [INFO] main: Total events processed: 39
+2026-04-14 17:50:46,838 [INFO] main: Windows flushed: 11
+2026-04-14 17:50:46,838 [INFO] main: Late events: 9
+2026-04-14 17:50:46,839 [INFO] main: Dropped events: 1
+2026-04-14 17:50:46,839 [INFO] main: Duration: 4.10 seconds
+2026-04-14 17:50:46,839 [INFO] main: Throughput: 9.50 evt/s
+2026-04-14 17:50:46,840 [INFO] main: ============================================================
